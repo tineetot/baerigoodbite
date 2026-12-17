@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/frameLayout3"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".OrderReceiptActivity" >
+
+    <TextView
+        android:id="@+id/textView35"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="44dp"
+        android:fontFamily="@font/nunito_medium"
+        android:text="✓ Order Successfully Placed"
+        android:textColor="#2B1A1F"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.166"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView28" />
+
+    <TextView
+        android:id="@+id/textView36"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:fontFamily="@font/nunito_medium"
+        android:text="Thank you for ordering!"
+        android:textColor="#2B1A1F"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.096"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView35" />
+
+    <TextView
+        android:id="@+id/textView28"
+        android:layout_width="414dp"
+        android:layout_height="125dp"
+        android:background="#A3162F"
+        android:fontFamily="@font/fredoka_medium"
+        android:gravity="center_vertical"
+        android:text="   baerigoodbite."
+        android:textColor="#FFFFFF"
+        android:textSize="35sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/textView30"
+        android:layout_width="146dp"
+        android:layout_height="18dp"
+        android:layout_marginTop="84dp"
+        android:fontFamily="@font/nunito_medium"
+        android:text="ORDER RECEIPT"
+        android:textColor="#FFFFFF"
+        android:textSize="13sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.094"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView12"
+        android:layout_width="367dp"
+        android:layout_height="182dp"
+        android:layout_marginTop="15dp"
+        app:cardCornerRadius="17dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView36">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/finalOrderName"
+                android:layout_width="135dp"
+                android:layout_height="23dp"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="28dp"
+                android:fontFamily="@font/nunito_medium"
+                android:textColor="#2B1A1F"
+                android:textSize="18dp"
+                android:textStyle="bold"
+                app:layout_constraintStart_toEndOf="@+id/finalorderPicture"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/finalCustomerName"
+                android:layout_width="231dp"
+                android:layout_height="16dp"
+                android:layout_marginTop="16dp"
+                android:fontFamily="@font/nunito_medium"
+                android:textAlignment="viewEnd"
+                android:textColor="#2B1A1F"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.719"
+                app:layout_constraintStart_toEndOf="@+id/finalOrderSummary2"
+                app:layout_constraintTop_toBottomOf="@+id/finalorderPicture" />
+
+            <TextView
+                android:id="@+id/finalDelAddress"
+                android:layout_width="231dp"
+                android:layout_height="16dp"
+                android:layout_marginTop="6dp"
+                android:fontFamily="@font/nunito_medium"
+                android:textAlignment="viewEnd"
+                android:textColor="#2B1A1F"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.483"
+                app:layout_constraintStart_toEndOf="@+id/finalOrderSummary3"
+                app:layout_constraintTop_toBottomOf="@+id/finalCustomerName"
+                app:layout_constraintVertical_bias="0.0" />
+
+            <TextView
+                android:id="@+id/finalQuantity"
+                android:layout_width="146dp"
+                android:layout_height="18dp"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="4dp"
+                android:textColor="#6E5A60"
+                android:textSize="11sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toEndOf="@+id/finalorderPicture"
+                app:layout_constraintTop_toBottomOf="@+id/finalOrderName" />
+
+            <TextView
+                android:id="@+id/finalOrderSummary2"
+                android:layout_width="63dp"
+                android:layout_height="15dp"
+                android:layout_marginTop="16dp"
+                android:text="Customer"
+                android:textColor="#6E5A60"
+                android:textSize="11sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.052"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/finalorderPicture" />
+
+            <TextView
+                android:id="@+id/finalOrderSummary3"
+                android:layout_width="89dp"
+                android:layout_height="16dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="7dp"
+                android:text="Delivery Address"
+                android:textColor="#6E5A60"
+                android:textSize="11sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/finalOrderSummary2"
+                app:layout_constraintVertical_bias="0.037" />
+
+            <ImageView
+                android:id="@+id/finalorderPicture"
+                android:layout_width="87dp"
+                android:layout_height="84dp"
+                android:layout_marginStart="16dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_bias="0.163" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView13"
+        android:layout_width="366dp"
+        android:layout_height="114dp"
+        android:layout_marginTop="16dp"
+        app:cardCornerRadius="17dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.488"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/cardView12">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/finalOrderSummary5"
+                android:layout_width="84dp"
+                android:layout_height="16dp"
+                android:layout_marginTop="16dp"
+                android:text="Original Amount"
+                android:textColor="#6E5A60"
+                android:textSize="11sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.056"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/discountTag"
+                android:layout_width="84dp"
+                android:layout_height="16dp"
+                android:layout_marginTop="13dp"
+                android:text="Discount"
+                android:textColor="#6E5A60"
+                android:textSize="11sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.06"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/finalOrderSummary5" />
+
+            <TextView
+                android:id="@+id/textView39"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="13dp"
+                android:fontFamily="@font/nunito_medium"
+                android:text="Final Amount"
+                android:textColor="#A3162F"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/discountTag"
+                app:layout_constraintVertical_bias="0.0" />
+
+            <TextView
+                android:id="@+id/finalAmountPrice"
+                android:layout_width="150dp"
+                android:layout_height="21dp"
+                android:layout_marginTop="16dp"
+                android:fontFamily="@font/nunito_medium"
+                android:textAlignment="viewEnd"
+                android:textColor="#A3162F"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.811"
+                app:layout_constraintStart_toEndOf="@+id/textView39"
+                app:layout_constraintTop_toBottomOf="@+id/finalDiscount" />
+
+            <TextView
+                android:id="@+id/originalAmount"
+                android:layout_width="231dp"
+                android:layout_height="16dp"
+                android:layout_marginTop="16dp"
+                android:fontFamily="@font/nunito_medium"
+                android:textAlignment="viewEnd"
+                android:textColor="#2B1A1F"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.457"
+                app:layout_constraintStart_toEndOf="@+id/finalOrderSummary5"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/finalDiscount"
+                android:layout_width="231dp"
+                android:layout_height="16dp"
+                android:layout_marginStart="15dp"
+                android:layout_marginTop="12dp"
+                android:fontFamily="@font/nunito_medium"
+                android:textAlignment="viewEnd"
+                android:textColor="#2B1A1F"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toEndOf="@+id/discountTag"
+                app:layout_constraintTop_toBottomOf="@+id/originalAmount" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+
+    <Button
+        android:id="@+id/backtoMenu"
+        android:layout_width="360dp"
+        android:layout_height="53dp"
+        android:layout_marginTop="19dp"
+        android:backgroundTint="#A3162F"
+        android:text="Back to Menu"
+        android:textColor="#FFFFFF"
+        android:textSize="15dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/cardView13" />
+</androidx.constraintlayout.widget.ConstraintLayout>
