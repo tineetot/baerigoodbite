@@ -1,5 +1,5 @@
 # baerigoodbite.
-A food ordering app for Android (Java and XML), made for the Set B Food App activity.
+A food ordering app for Android (Java and XML), made for a Food App activity.
 
 ## Features
 - Menu with 5 food items and photos
