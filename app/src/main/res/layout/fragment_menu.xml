@@ -57,9 +57,10 @@
                 android:src="@drawable/cherry_cheesecakes"
                 app:layout_constraintBottom_toBottomOf="parent"
                 app:layout_constraintEnd_toStartOf="@+id/textView10"
-                app:layout_constraintHorizontal_bias="0.533"
+                app:layout_constraintHorizontal_bias="0.592"
                 app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toTopOf="parent" />
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_bias="0.52" />
 
             <TextView
                 android:id="@+id/textView11"
@@ -395,10 +396,11 @@
                 android:layout_width="83dp"
                 android:layout_height="81dp"
                 android:layout_marginStart="16dp"
-                android:src="@drawable/pasta_creamy"
+                android:src="@drawable/creamy_pasta"
                 app:layout_constraintBottom_toBottomOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toTopOf="parent" />
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_bias="0.523" />
 
             <TextView
                 android:id="@+id/textView18"
