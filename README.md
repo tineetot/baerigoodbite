@@ -2,6 +2,12 @@
 
 A simple Android food ordering application developed using Java and XML in Android Studio as part of an Application Development academic project.
 
+<p align="center">
+  <img src="assets/baerigoodbite-poster.png" 
+       alt="baerigoodbite Android Application Showcase"
+       width="100%">
+</p>
+
 ## About the Project
 
 **baerigoodbite** is a restaurant ordering application where users can browse food items, place orders, calculate their total, and view receipts with automatically applied discounts.
