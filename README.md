@@ -3,7 +3,7 @@
 A simple Android food ordering application developed using Java and XML in Android Studio as part of an Application Development academic project.
 
 <p align="center">
-  <img src="baerigoodbite-poster.png" 
+  <img src="assets/baerigoodbiteposter.png" 
        alt="baerigoodbite Android Application Showcase"
        width="100%">
 </p>
